@@ -13,7 +13,7 @@ const ALLOWED = {
 const DEF = {Dyvane:[50,126],OG:[18,104],Taran:[41,104],Yazan:[59,104],Noah:[82,104],Mehmet:[18,82],Yosof:[38,84],Farhad:[62,84],Sherif:[82,82],Bryce:[47,62],Sameed:[50,72]};
 // With the ball: the head coach's 4-2-2-2 base setup.
 const BASE = {Bryce:[50,16],Sameed:[50,30],Mehmet:[18,60],Sherif:[82,60],Yosof:[38,76],Farhad:[62,76],OG:[12,90],Noah:[88,90],Taran:[37,100],Yazan:[63,100],Dyvane:[50,122]};
-const OPP_WB = {o1:[50,6],o2:[16,32],o3:[38,28],o4:[62,28],o5:[84,32],o6:[14,46],o7:[38,50],o8:[62,50],o9:[86,46],o10:[44,88],o11:[56,88]};
+const OPP_WB = {o1:[50,6],o2:[16,20],o3:[40,13],o4:[60,13],o5:[84,20],o6:[14,40],o7:[38,42],o8:[62,42],o9:[86,40],o10:[44,88],o11:[56,88]};
 const FT = {Dyvane:[50,118],Taran:[38,92],Yazan:[62,92],OG:[18,86],Noah:[82,86],Yosof:[44,47],Farhad:[59,63],Mehmet:[20,34],Sherif:[80,34],Bryce:[41,30],Sameed:[58,36]};
 
 const OPP_ATT   = {o1:[50,42],o2:[12,64],o3:[37,54],o4:[63,54],o5:[88,64],o6:[14,74],o7:[38,70],o8:[62,70],o9:[86,74],o10:[36,92],o11:[64,92]};
@@ -102,17 +102,17 @@ const TABS = [
     {b:["pass","Dyvane","Taran"],t:"GK starts short to LCB. Their striker closes LCB and stands in the lane to LCDM, so LCB doesn't force it.",
      m:{Taran:[35,100],Dyvane:[50,118],o10:[38,92],o11:[52,86],o7:[38,58]}},
     {b:["pass","Taran","OG"],t:"Option 2: LCB plays wide to LB, who takes it at the bottom of zone 7.",
-     m:{OG:[10,86],Taran:[34,100],o10:[30,94],o6:[12,70],Yosof:[34,78]}},
+     m:{OG:[10,86],Taran:[34,100],o10:[30,94],o6:[12,54],Yosof:[34,78]}},
     {b:["pass","OG","Yosof"],t:"LB goes inside to LCDM, then steps high and wide. We move into the left-side shape: RB tucks into a back three, LCAM comes inside, CAM/CF drops between the lines.",sp:["OG"],
-     m:{Yosof:[28,80],OG:[8,64],Farhad:[46,80],Taran:[31,100],Yazan:[50,100],Noah:[72,100],Mehmet:[28,40],Sherif:[66,40],Sameed:[46,48],Bryce:[50,14],o10:[34,92],o6:[16,56],o7:[38,58],o2:[20,40]}},
+     m:{Yosof:[28,80],OG:[8,64],Farhad:[46,80],Taran:[31,100],Yazan:[50,100],Noah:[72,100],Mehmet:[28,40],Sherif:[66,40],Sameed:[46,48],Bryce:[50,16],o10:[34,92],o6:[16,56],o7:[38,58],o2:[20,30]}},
     {b:["pass","Yosof","Mehmet"],t:"LCDM plays forward to LCAM, now inside in zone 13. Their full-back has to come out to him.",
      m:{o2:[24,34],o6:[18,50],Mehmet:[28,41],OG:[8,62],Yosof:[28,78]}},
-    {b:["pass","Mehmet","Bryce"],t:"LCAM finds the ST's feet. The ST holds it up with his back to goal while the three behind him close in.",
-     m:{Bryce:[48,18],o3:[44,24],Sameed:[44,34],Sherif:[66,36],Mehmet:[30,36]}},
+    {b:["pass","Mehmet","Bryce"],t:"LCAM finds the ST, who has stayed level with their last defender and checks short to his feet. He holds it up with his back to goal while the three behind him close in.",
+     m:{Bryce:[48,21],o3:[46,15],o4:[60,15],Sameed:[44,34],Sherif:[66,36],Mehmet:[30,36]}},
     {b:["pass","Bryce","Sameed"],t:"ST lays it off sideways to CAM/CF, who has come up alongside him. We're in their half now. Hold it here.",
-     m:{Sameed:[55,21],o8:[56,42],Farhad:[46,72],Yosof:[30,72],Bryce:[48,17]}},
+     m:{Sameed:[55,23],o8:[56,42],Farhad:[46,72],Yosof:[30,72],Bryce:[48,22]}},
     {b:["pass","Sameed","Sherif"],t:"CAM/CF switches to RCAM. The ball moves across their half and nobody rushes.",
-     m:{Sherif:[70,24],o9:[80,36],o5:[84,26],Sameed:[55,22]}}
+     m:{Sherif:[70,25],o9:[80,36],o5:[84,22],Sameed:[55,24]}}
     ]},
   { id:"right", name:"Build down the right", trigger:"Their strikers sit off, so RCB has time to play into RCDM.",
     coach:"From the base setup we move into the right-side shape. RB steps high and wide, RCDM pushes up behind RCAM as the safe option, LB tucks into a back three. RCAM and CAM/CF work the one-two.",
@@ -126,13 +126,13 @@ const TABS = [
     {b:["pass","Farhad","Noah"],t:"RCDM plays wide to RB. The team starts to move into the right-side shape: LB tucks in, the back three slides right.",
      m:{Noah:[90,82],OG:[24,100],Taran:[50,100],Yazan:[72,100],Yosof:[46,82],Farhad:[70,76],o9:[86,56]}},
     {b:["carry","Noah"],t:"RB drives high and wide into zone 12. RCDM pushes up behind RCAM; LCAM, CAM/CF and RCAM make a three behind the ST.",sp:["Noah"],
-     m:{Noah:[92,50],Farhad:[72,74],Mehmet:[35,40],Sameed:[57,40],Sherif:[72,40],Bryce:[50,14],o9:[86,58],o5:[86,36],o8:[62,52],o4:[62,30]}},
+     m:{Noah:[92,50],Farhad:[72,74],Mehmet:[35,40],Sameed:[57,40],Sherif:[72,40],Bryce:[50,16],o9:[86,58],o5:[86,30],o8:[62,52],o4:[62,24]}},
     {b:["pass","Noah","Sherif"],t:"RB plays inside to RCAM, then holds the width.",
-     m:{Sherif:[72,40],o5:[82,34],o9:[88,54],Mehmet:[36,38],Bryce:[48,16]}},
+     m:{Sherif:[72,40],o5:[82,32],o9:[88,54],Mehmet:[36,38],Bryce:[48,18]}},
     {b:["pass","Sherif","Sameed"],t:"RCAM plays into CAM/CF and moves. He's the one-two partner, always available for the return.",
      m:{Sameed:[58,40],Sherif:[76,34],o8:[62,46],o4:[64,32]}},
     {b:["pass","Sameed","Sherif"],t:"CAM/CF gives it straight back into RCAM's run. The one-two takes out their midfielder. Hold it in their half.",sp:["Sherif"],
-     m:{Sherif:[76,28],Sameed:[56,36],Bryce:[48,16],o5:[86,30],o4:[66,26]}}
+     m:{Sherif:[76,28],Sameed:[56,36],Bryce:[48,20],o5:[86,26],o4:[66,22]}}
     ]},
   { id:"press", name:"Beat the press", trigger:"Their strikers press high and jump on LCB as soon as he gets it.",
     coach:"One touch, sideways. Pressure on one side opens space on the other. We never go back to the GK and never force the CDM. The left opens because they pressed right, and we finish in the left-side shape.",
@@ -140,7 +140,7 @@ const TABS = [
     setup:{ours:BASE,opp:OPP_PRESS,ball:"Dyvane"},
     steps:[
     {b:["pass","Dyvane","Taran"],t:"Their striker jumps on LCB as soon as he gets it. The lane to LCDM is shadowed, so LCB doesn't force it.",
-     m:{Taran:[37,102],o10:[38,95],o11:[54,94],Dyvane:[50,120]}},
+     m:{Taran:[37,102],o10:[38,95],o11:[54,94],Dyvane:[50,120],Bryce:[50,40],Sameed:[50,52]},sp:["Bryce"]},
     {b:["pass","Taran","Yazan"],t:"LCB switches to RCB before the press lands. One touch, sideways. Their strikers are now on the wrong side.",
      m:{o10:[46,98],o11:[58,94],Yazan:[64,101]}},
     {b:["pass","Yazan","Noah"],t:"RCB plays to RB. Their winger sprints to press him. RCDM shows inside.",sp:["o9"],
@@ -150,9 +150,9 @@ const TABS = [
     {b:["pass","Farhad","Yosof"],t:"RCDM swings it across to LCDM. Their two strikers and their winger are all on the right now. The left is open.",
      m:{Yosof:[38,78],Mehmet:[20,58],o10:[52,96],o11:[66,96],o7:[34,58]}},
     {b:["pass","Yosof","Mehmet"],t:"LCDM plays forward to LCAM, who is free. LB steps up behind him: we're moving into the left-side shape.",
-     m:{Mehmet:[22,56],OG:[10,72],Yosof:[34,76],Noah:[74,100],Bryce:[48,18],Sameed:[46,40],o6:[16,62]}},
-    {b:["pass","Mehmet","Bryce"],t:"LCAM plays into the ST. We're through their press and in their half.",
-     m:{Bryce:[48,22],Sameed:[44,34],Mehmet:[26,48],Sherif:[68,42],o3:[42,30],o7:[34,52]}}
+     m:{Mehmet:[22,56],OG:[10,72],Yosof:[34,76],Noah:[74,100],Bryce:[48,44],Sameed:[44,52],o6:[16,62]}},
+    {b:["pass","Mehmet","Bryce"],t:"LCAM plays into the ST, who has stayed level with their high line and checks short to his feet. We're through their press and in their half.",
+     m:{Bryce:[48,48],Sameed:[42,52],Mehmet:[26,50],Sherif:[68,46],o3:[46,42],o7:[32,58]}}
     ]}
   ]},
 
